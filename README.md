@@ -100,6 +100,12 @@ The output labels are `observed`, `recurring`, and `recurring_across_locations`.
 
 The software suite covers synthetic captures, active SQLite WAL writes, restart, rollback, rotation, duplicate input, retention, event-time windows, HTTP behavior and conservative GPS joins. Run `python -B research/evaluate_route_cases.py` for eleven route-policy examples, including a silent phone, address changes, companions and fixed APs. These checks do not measure RF detection performance. See [GitHub Actions](https://github.com/ArgeliusLabs/Chasing-Your-Tail-NG/actions/workflows/core-tests.yml) for checks on each revision.
 
+Explore the eleven synthetic route-policy examples and their explanations.
+
+Run it now, within your browser:
+
+[![Run now](https://env.now/badges/run-now.svg)](https://env.now/bash+python/gh/ArgeliusLabs/Chasing-Your-Tail-NG?entrypoint=research/evaluate_route_cases.py)
+
 ## Legacy code and contributions
 
 The original scripts remain for migration and audit reproducibility; they do not call this runtime. The old `requirements.txt` belongs to those scripts. The separate `research/reproduce_ng_findings.py` reproduces legacy defects and requires the legacy `cryptography` dependency. It is not the new runtime's acceptance suite.
